@@ -7,7 +7,7 @@ let name = button.getAttribute("data-name");
 let price = Number(button.getAttribute("data-price");
 count = count + 1;
 total = total + price;
-document.getElementById("cart").textContent = "Cart: " + count + "items - $" + total;
+document.getElementById("cart").textContent = "Cart: " + count + " items - $" + total;
 let item = document.createElement("li");
 item.textContent = name + " - $" + price;
 document.getElementById("cartlist").appendChild(item);
