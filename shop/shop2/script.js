@@ -1,10 +1,10 @@
 let count = 0;
-let count = 0;
-let button = document.querySelectorAll(".add");
+let total = 0;
+let buttons = document.querySelectorAll(".add");
 buttons.forEach(function(button) {
 button.addEventListener("click", function() { 
 let name = button.getAttribute("data-name");
-let price = Number(button.getAttribute("data-name");
+let price = Number(button.getAttribute("data-price");
 count = count + 1;
 total = total + price;
 document.getElementById("cart").textContent = "Cart: " + count + "items - $" + total;
